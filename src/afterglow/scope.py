@@ -121,4 +121,4 @@ class Scope(Widget):
             previous = y
 
         lines = "\n".join("".join(chr(BRAILLE_BASE | cell) for cell in row) for row in grid)
-        return Text(lines, style=self.app.art_color(), no_wrap=True)
+        return Text(lines, style=self.app.scope_color(), no_wrap=True)

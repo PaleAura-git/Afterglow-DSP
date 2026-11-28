@@ -33,6 +33,7 @@ class Config:
     engine_command: str = ""
     theme_file: str = ""
     art_color: str = "accent"
+    scope_color: str = ""
 
 
 def load_config(path: Path = CONFIG_FILE) -> Config:
@@ -56,4 +57,5 @@ def load_config(path: Path = CONFIG_FILE) -> Config:
         engine_command=str(data.get("engine_command", "")).strip(),
         theme_file=str(data.get("theme_file", "")).strip(),
         art_color=str(data.get("art_color", "accent")).strip(),
+        scope_color=str(data.get("scope_color", "")).strip(),
     )

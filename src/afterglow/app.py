@@ -435,6 +435,12 @@ class AfterglowApp(App):
         accent = self.current_theme.accent or "white"
         return resolve_color(self.session.config.art_color, self.palette, accent)
 
+    def scope_color(self) -> str:
+        name = self.session.config.scope_color
+        if not name:
+            return self.art_color()
+        return resolve_color(name, self.palette, self.current_theme.accent or "white")
+
     def sync_theme(self) -> None:
         if not self.theme_watcher.changed():
             return
