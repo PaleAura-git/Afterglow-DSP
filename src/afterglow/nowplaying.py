@@ -61,7 +61,7 @@ class TrackInfo(PlaybackWidget):
                 ("pick something in the library (2),\nor press space to resume", "dim"),
             )
         return Text.assemble(
-            (playback.track, f"bold {self.accent()}"),
+            (playback.track, f"bold {self.app.title_color()}"),
             "\n",
             (playback.artists, ""),
             "\n",
